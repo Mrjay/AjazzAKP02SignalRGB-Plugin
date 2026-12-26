@@ -73,3 +73,5 @@ Reports from AKP02 owners are welcome. Please include your Linux distribution, S
 ## Credits
 
 Protocol details come largely from [deonspengler/akp02](https://github.com/deonspengler/akp02), a reverse-engineered Linux library for this panel.
+
+AI used to help translate from python to javascript
