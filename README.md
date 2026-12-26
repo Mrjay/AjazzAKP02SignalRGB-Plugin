@@ -6,11 +6,11 @@ A community plugin that aims to drive the Ajazz AKP02 secondary display (1920x46
 This project is unofficial. It is not affiliated with or endorsed by Ajazz or SignalRGB.
 
 | Feature | State |
-| Device detection                                                         | Working |
-| Listed as an LCD, with LCD controls                                      | Working |
-| LCD widgets shown on the panel                                           | Working |
-| Panel Power and Panel Backlight settings                                 | Working in seperate control panel |
-| LCD section's off switch and brightness                                  | Not controlled through lighting, signalrgb currently expecting RGB light strip? |
+| Device detection                                                         | Working |\
+| Listed as an LCD, with LCD controls                                      | Working |\
+| LCD widgets shown on the panel                                           | Working |\
+| Panel Power and Panel Backlight settings                                 | Working in seperate control panel |\
+| LCD section's off switch and brightness                                  | Not controlled through lighting, signalrgb currently expecting RGB light strip? |\
 
 ## Requirements
 
